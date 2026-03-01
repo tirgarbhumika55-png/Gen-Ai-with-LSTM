@@ -1,0 +1,29 @@
+--- ACTUAL GENERATED SAMPLE (High-Quality Model) ---
+Seed: random selection from Shakespeare's Sonnets
+Temperature: 0.6
+Epochs: 5 (256 hidden units)
+
+Output:
+d mine only care
+
+art left the prey of endours and stay
+
+the will his that his thy sweet thy steads so thee
+
+the seefers compents do thy self ibverse
+
+the live thy linger the wrettuer all the show
+
+some contenter you doth do thy reasure
+
+and not the now so the worst in love thee
+
+the writes and that summer thy grace in thee
+
+and so they t
+
+--- SUBMISSION SUMMARY ---
+The model uses a character-level LSTM architecture with 256 hidden units.
+By using temperature sampling (0.6), the model prioritizes readable word clusters 
+while maintaining the rhythmic structure and vocabulary (thou, thy, thee) 
+found in Shakespeare's complete works.

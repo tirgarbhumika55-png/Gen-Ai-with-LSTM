@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.venv/
+env/
+venv/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large dataset (optional, but let's keep it to make the project "ready to go")
+# shakespeare.txt
+
+# Model weights
+# shakespeare_lstm.pth
+# shakespeare_lstm_v2.pth
+# best_model.h5
